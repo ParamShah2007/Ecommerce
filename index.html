@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="styles.css" />
+    <script type="module" src="script.js"></script>
+    <title>E-Commerce</title>
+  </head>
+
+  <body>
+    <header class="header">
+      <h1 class="logo">Pal EnterPrise</h1>
+      <nav class="nav">
+        <a href="#" class="nav-pill">Home</a>
+        <a href="#" class="nav-pill active">Products</a>
+        <a href="#" class="nav-pill">Cart</a>
+      </nav>
+    </header>
+    <main>
+      <section class="page-display">
+        <div id="filters-section">
+          <h2>Filters</h2>
+          <br />
+          <h3>Product Types</h3>
+          <br />
+          <label><input type="radio" name="type" value="kits" /> Kits</label
+          ><br /><br />
+          <label
+            ><input type="radio" name="type" value="banners" /> Banners</label
+          ><br /><br />
+
+          <h3>Rating:</h3>
+          <br />
+          <input
+            id="rating-input"
+            type="range"
+            step="0.1"
+            min="0"
+            max="5"
+            value="0"
+          /><br />
+          <p>Greater than: <span id="rating-output">0</span></p>
+          <br />
+
+          <h3>Categories</h3>
+          <br />
+          <label
+            ><input type="checkbox" class="category-checkbox" value="golden" />
+            Golden </label
+          ><br /><br />
+          <label
+            ><input type="checkbox" class="category-checkbox" value="white" />
+            White </label
+          ><br /><br />
+          <label
+            ><input type="checkbox" class="category-checkbox" value="black" />
+            Black </label
+          ><br /><br />
+          <label
+            ><input type="checkbox" class="category-checkbox" value="blue" />
+            Blue </label
+          ><br /><br />
+          <label
+            ><input type="checkbox" class="category-checkbox" value="multi" />
+            Multi </label
+          ><br /><br />
+          <button id="clear-btn">Clear</button>
+        </div>
+        <div id="productsDisplay"></div>
+      </section>
+    </main>
+  </body>
+</html>
